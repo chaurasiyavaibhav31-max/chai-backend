@@ -1,0 +1,17 @@
+{
+  "name": "backend.proj1",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "chai",
+    "me",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "vaibhav",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
